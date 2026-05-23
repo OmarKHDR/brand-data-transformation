@@ -1,0 +1,202 @@
+[
+  {
+    "_id": "66069ff93007b006635c0245",
+    "brandName": "Ward, Hand and Ortiz",
+    "yearFounded": 1970,
+    "headquarters": "Jastside",
+    "numberOfLocations": 2132,
+    "createdAt": "2026-05-23T11:43:33.408Z",
+    "updatedAt": "2026-05-23T11:43:33.408Z",
+    "__v": 0
+  },
+  {
+    "_id": "66069ff93007b006635c0246",
+    "brandName": "Ergonomic Frozen Bacon",
+    "yearFounded": 1600,
+    "headquarters": "Gavinstead",
+    "numberOfLocations": 1,
+    "createdAt": "2026-05-23T11:43:33.422Z",
+    "updatedAt": "2026-05-23T11:43:33.422Z",
+    "__v": 0
+  },
+  {
+    "_id": "66069ff93007b006635c0247",
+    "brandName": "Breitenberg, Greenholt and Ledner",
+    "yearFounded": 1982,
+    "headquarters": "Fort Lenna",
+    "numberOfLocations": 1000,
+    "createdAt": "2026-05-23T11:43:33.425Z",
+    "updatedAt": "2026-05-23T11:43:33.425Z",
+    "__v": 0
+  },
+  {
+    "_id": "66069ff93007b006635c0248",
+    "brandName": "Modern Granite Fish",
+    "yearFounded": 1970,
+    "headquarters": "Kundebury",
+    "numberOfLocations": 1,
+    "createdAt": "2026-05-23T11:43:33.429Z",
+    "updatedAt": "2026-05-23T11:43:33.429Z",
+    "__v": 0
+  },
+  {
+    "_id": "66069ff93007b006635c0249",
+    "brandName": "Gorgeous Granite Pizza",
+    "yearFounded": 1980,
+    "headquarters": "Jonesborough",
+    "numberOfLocations": 1,
+    "createdAt": "2026-05-23T11:43:33.433Z",
+    "updatedAt": "2026-05-23T11:43:33.433Z",
+    "__v": 0
+  },
+  {
+    "_id": "66069ff93007b006635c024a",
+    "brandName": "Oriental Plastic Pants",
+    "yearFounded": 1970,
+    "headquarters": "Wardfort",
+    "numberOfLocations": 1,
+    "createdAt": "2026-05-23T11:43:33.436Z",
+    "updatedAt": "2026-05-23T11:43:33.436Z",
+    "__v": 0
+  },
+  {
+    "_id": "66069ff93007b006635c024b",
+    "brandName": "Refined Granite Towels",
+    "yearFounded": 1600,
+    "headquarters": "Lemkeland",
+    "numberOfLocations": 1,
+    "createdAt": "2026-05-23T11:43:33.439Z",
+    "updatedAt": "2026-05-23T11:43:33.439Z",
+    "__v": 0
+  },
+  {
+    "_id": "66069ff93007b006635c024c",
+    "brandName": "Corkery Inc",
+    "yearFounded": 1935,
+    "headquarters": "DuBuqueburgh",
+    "numberOfLocations": 9200,
+    "createdAt": "2026-05-23T11:43:33.450Z",
+    "updatedAt": "2026-05-23T11:43:33.450Z",
+    "__v": 0
+  },
+  {
+    "_id": "66069ff93007b006635c024d",
+    "brandName": "Licensed Concrete Tuna",
+    "yearFounded": 1600,
+    "headquarters": "West Mylesboro",
+    "numberOfLocations": 1,
+    "createdAt": "2026-05-23T11:43:33.454Z",
+    "updatedAt": "2026-05-23T11:43:33.454Z",
+    "__v": 0
+  },
+  {
+    "_id": "66069ff93007b006635c024e",
+    "brandName": "Generic Cotton Pizza",
+    "yearFounded": 1600,
+    "headquarters": "North Ralphport",
+    "numberOfLocations": 1,
+    "createdAt": "2026-05-23T11:43:33.457Z",
+    "updatedAt": "2026-05-23T11:43:33.457Z",
+    "__v": 0
+  },
+  {
+    "_id": "6a1192e5025859bcadcc60b2",
+    "brandName": "Rohan, Donnelly and Bogisich",
+    "yearFounded": 1600,
+    "headquarters": "Langworthfield",
+    "numberOfLocations": 5,
+    "__v": 0,
+    "createdAt": "2026-05-23T11:43:33.468Z",
+    "updatedAt": "2026-05-23T11:43:33.468Z"
+  },
+  {
+    "_id": "6a1192e5025859bcadcc60b3",
+    "brandName": "VonRueden LLC",
+    "yearFounded": 2026,
+    "headquarters": "Maxineport",
+    "numberOfLocations": 2,
+    "__v": 0,
+    "createdAt": "2026-05-23T11:43:33.470Z",
+    "updatedAt": "2026-05-23T11:43:33.470Z"
+  },
+  {
+    "_id": "6a1192e5025859bcadcc60b4",
+    "brandName": "O'Hara LLC",
+    "yearFounded": 2001,
+    "headquarters": "Madison",
+    "numberOfLocations": 1,
+    "__v": 0,
+    "createdAt": "2026-05-23T11:43:33.470Z",
+    "updatedAt": "2026-05-23T11:43:33.470Z"
+  },
+  {
+    "_id": "6a1192e5025859bcadcc60b5",
+    "brandName": "Gutkowski, Beahan and Schuppe",
+    "yearFounded": 1950,
+    "headquarters": "Port Eleonoreside",
+    "numberOfLocations": 12000,
+    "__v": 0,
+    "createdAt": "2026-05-23T11:43:33.470Z",
+    "updatedAt": "2026-05-23T11:43:33.470Z"
+  },
+  {
+    "_id": "6a1192e5025859bcadcc60b6",
+    "brandName": "Botsford - Hoppe",
+    "yearFounded": 1700,
+    "headquarters": "Woodland",
+    "numberOfLocations": 80,
+    "__v": 0,
+    "createdAt": "2026-05-23T11:43:33.470Z",
+    "updatedAt": "2026-05-23T11:43:33.470Z"
+  },
+  {
+    "_id": "6a1192e5025859bcadcc60b7",
+    "brandName": "Metz and Sons",
+    "yearFounded": 2022,
+    "headquarters": "Frankton",
+    "numberOfLocations": 9,
+    "__v": 0,
+    "createdAt": "2026-05-23T11:43:33.470Z",
+    "updatedAt": "2026-05-23T11:43:33.470Z"
+  },
+  {
+    "_id": "6a1192e5025859bcadcc60b8",
+    "brandName": "Batz - Nienow Computer",
+    "yearFounded": 1999,
+    "headquarters": "Fort Heberstead",
+    "numberOfLocations": 33,
+    "__v": 0,
+    "createdAt": "2026-05-23T11:43:33.470Z",
+    "updatedAt": "2026-05-23T11:43:33.470Z"
+  },
+  {
+    "_id": "6a1192e5025859bcadcc60b9",
+    "brandName": "Gutkowski Group",
+    "yearFounded": 1988,
+    "headquarters": "East Jared North Jermaine",
+    "numberOfLocations": 44,
+    "__v": 0,
+    "createdAt": "2026-05-23T11:43:33.470Z",
+    "updatedAt": "2026-05-23T11:43:33.470Z"
+  },
+  {
+    "_id": "6a1192e5025859bcadcc60ba",
+    "brandName": "Leannon, Bernhard and Raynor",
+    "yearFounded": 1975,
+    "headquarters": "Lilaboro",
+    "numberOfLocations": 250,
+    "__v": 0,
+    "createdAt": "2026-05-23T11:43:33.470Z",
+    "updatedAt": "2026-05-23T11:43:33.470Z"
+  },
+  {
+    "_id": "6a1192e5025859bcadcc60bb",
+    "brandName": "Beatty Inc",
+    "yearFounded": 2015,
+    "headquarters": "East Darnellfort",
+    "numberOfLocations": 3,
+    "__v": 0,
+    "createdAt": "2026-05-23T11:43:33.470Z",
+    "updatedAt": "2026-05-23T11:43:33.470Z"
+  }
+]

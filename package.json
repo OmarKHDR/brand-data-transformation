@@ -27,6 +27,7 @@
   "dependencies": {
     "@faker-js/faker": "^10.4.0",
     "mongoose": "^9.6.2",
+    "tsx": "^4.22.3",
     "xlsx": "^0.18.5"
   },
   "devDependencies": {
