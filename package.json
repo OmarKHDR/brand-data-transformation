@@ -1,0 +1,37 @@
+{
+  "name": "brand-data-transformation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts",
+    "dev:import": "tsx watch src/task1-import.ts",
+    "dev:transform": "tsx watch src/task1-transform.ts",
+    "dev:seed": "tsx watch src/task2-seed.ts",
+    "dev:export": "tsx watch src/task3-export.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/OmarKHDR/brand-data-transformation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/OmarKHDR/brand-data-transformation/issues"
+  },
+  "homepage": "https://github.com/OmarKHDR/brand-data-transformation#readme",
+  "dependencies": {
+    "@faker-js/faker": "^10.4.0",
+    "mongoose": "^9.6.2",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
